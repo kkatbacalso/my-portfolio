@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Katrina Paula Madagmit, an aspiring IT professional.">
+  <title>Katrina Paula Madagmit | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">KPM<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Katrina Paula<br>Madagmit.</span></h1>
+        <h2>Aspiring IT Professional</h2>
+        <p class="intro">I am a third-year BSIT student majoring in Business Analytics. I enjoy learning how technology and data can be used to understand problems and create useful solutions.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View My Work</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative portfolio illustration">
+        <div class="blob"></div>
+        <div class="profile-card">
+          <div class="avatar">K<span>✦</span></div>
+          <p class="card-name">Katrina Paula Madagmit</p>
+          <p class="card-role">Aspiring IT Professional</p>
+          <div class="mini-tags"><span>IT</span><span>Analytics</span><span>Learning</span></div>
+        </div>
+        <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-text">I am currently pursuing a Bachelor of Science in Information Technology, majoring in Business Analytics. As a student, I continue to build my knowledge in information technology, programming, and data analysis through academic activities and projects. I am motivated to improve my skills, explore new technologies, and gain experience creating practical digital solutions.</p>
+        <div class="about-facts">
+          <div><strong>Education</strong><span>BS Information Technology</span></div>
+          <div><strong>Year Level</strong><span>Third Year</span></div>
+          <div><strong>Major</strong><span>Business Analytics</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <p class="section-subtitle">These are areas I have been developing through coursework and hands-on practice.</p>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Web Development</h3><p>Building and styling basic websites using HTML, CSS, and JavaScript.</p></article>
+        <article class="skill-card"><div class="skill-icon">▦</div><h3>Data Analytics</h3><p>Working with datasets, organizing information, and interpreting results.</p></article>
+        <article class="skill-card"><div class="skill-icon">⌨</div><h3>Programming</h3><p>Developing problem-solving skills through programming exercises and projects.</p></article>
+        <article class="skill-card"><div class="skill-icon">◫</div><h3>Technical Documentation</h3><p>Preparing clear project documents, reports, and API explanations.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <p class="eyebrow">SOME OF MY WORK</p>
+        <h2 class="section-title">Featured <span>Project</span></h2>
+        <article class="project-card">
+          <div class="project-visual"><div class="browser-bar"><i></i><i></i><i></i></div><div class="mock-content"><span class="mock-line wide"></span><span class="mock-line"></span><div class="mock-blocks"><b></b><b></b><b></b></div></div></div>
+          <div class="project-info">
+            <p class="project-type">WEB DEVELOPMENT</p>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive personal website created to introduce my background, highlight the skills I am developing, and present my academic work in one place.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+        <!-- Add more projects here as you complete them. -->
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container narrow">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <p class="section-text">Thank you for visiting my portfolio. If you would like to connect or learn more about my work, you can reach me through email.</p>
+        <a class="button primary" href="mailto:kkatbacalso@gmail.com">Send Me an Email</a>
+        <p class="email">kkatbacalso@gmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><p>© <span id="year"></span> Katrina Paula Madagmit</p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
